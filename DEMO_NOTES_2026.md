@@ -63,4 +63,3 @@ New settings used by the demo features include:
 - Quest standalone builds use a different runtime settings location than Windows builds.
 - Installing a renamed APK with the same Android package identifier still replaces the existing Graph2VR app.
 - Controller recovery after Quest standby may still need follow-up work after the demo.
-- DotNetRDF endpoint handling is currently implemented around the existing Virtuoso workflow; GraphDB and other endpoint APIs need dedicated compatibility work.
