@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use Graph2VR, please cite the software using the metadata below."
+title: Graph2VR
+type: software
+authors:
+  - family-names: Kellmann
+    given-names: Alexander Jonathan
+    orcid: https://orcid.org/0000-0001-6108-5552
+    affiliation: Universitätsmedizin Greifswald
+    email: alexander.kellmann@uni-greifswald.de
+  - family-names: Postema
+    given-names: Max
+  - family-names: Svetachov
+    given-names: Pjotr
+  - family-names: de Keijser
+    given-names: Joris
+  - family-names: Wilson
+    given-names: Rebecca C.
+    orcid: https://orcid.org/0000-0003-2294-593X
+  - family-names: van Enckevort
+    given-names: Esther J.
+    orcid: https://orcid.org/0000-0002-2440-3993
+  - family-names: Swertz
+    given-names: Morris A.
+    orcid: https://orcid.org/0000-0002-0979-3401
+version: 1.4.1
+license: LGPL-3.0-only
+repository-code: https://github.com/AJKellmann/Graph2VR
+abstract: >-
+  Graph2VR is a virtual reality application for the interactive
+  visualization and exploration of RDF graphs and linked data,
+  supporting visual SPARQL query construction, graph layouts,
+  community detection, and the integration of external 3D models.
+keywords:
+  - Virtual Reality
+  - Semantic Web
+  - Linked Data
+  - RDF
+  - SPARQL
+  - Graph Visualization
+  - OpenXR
+  - Immersive Analytics
+  - Knowledge Graphs
+  - Graph Exploration
+  - Community Detection
